@@ -1,0 +1,80 @@
+/* CATALOGO */
+/* ESTILOS DEL CATÁLOGO */
+
+.portada h2 {
+    color: #ccc;
+}    
+.catalogo { 
+    padding: 30px;
+    text-align: center;
+}
+
+.catalogo h2 {
+    color: #1f4e79;
+    margin-bottom: 10px;
+}
+
+.catalogo p {
+    margin-bottom: 25px;
+}
+
+#productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+.producto-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.producto-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.producto-card h3 {
+    font-size: 16px;
+    color: #1f4e79;
+}
+
+.producto-card .precio {
+    font-size: 18px;
+    font-weight: bold;
+    color: #E89A35;
+}
+
+.producto-card button {
+    background-color: #1f4e79;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.producto-card button:hover {
+    background-color: #E89A35;
+}
+
+/* DISEÑO PARA CELULARES */
+
+@media (max-width: 600px) {
+    .catalogo {
+        padding: 15px;
+    }
+
+    #productos {
+        grid-template-columns: 1fr;
+    }
+}

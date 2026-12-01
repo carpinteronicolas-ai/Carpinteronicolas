@@ -105,13 +105,15 @@ nav div {
     flex-wrap: wrap;
     justify-content: center;
     gap: 10px;
+    align-items: flex-start;
 }
 
 .box {
     display: flex;
     flex-direction: column;
     flex: 0 1 200px;
-    height: 400px;
+    min-height: 400px;
+    height: auto;
     padding: 15px;
     border-radius: 15px;
     background-color: #ffffff;
@@ -466,3 +468,44 @@ footer a {
     }
 }
 
+
+/* BOTON VER MAS */
+.detalles {
+    display: none;
+}
+
+/* BOTONES VER MAS - SERVICIOS */
+
+.btn-detalles {
+    background-color: #0b2459;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-detalles:hover {
+    background-color: #143fb4;
+}
+
+/* ESTILOS DE LOS DETALLES DE CADA SERVICIO */
+
+.detalles {
+    display: none;
+    background-color: #f1f5f9;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.detalles p {
+    font-size: 14px;
+    color: #475569;
+    margin: 10px 0;
+    line-height: 1.5;
+}

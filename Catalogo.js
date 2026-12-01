@@ -1,3 +1,22 @@
+// BOTONES PARA MOSTRAR Y OCULTAR DETALLES DE LOS SERVICIOS
+
+const botones = document.querySelectorAll('.btn-detalles');
+
+botones.forEach(boton => {
+    boton.addEventListener('click', function() {
+        const detalles = boton.nextElementSibling;
+
+        if (detalles.style.display === 'none' || detalles.style.display === '') {
+            detalles.style.display = 'block';
+            boton.textContent = 'Ver menos';
+
+        } else {
+            detalles.style.display = 'none';
+            boton.textContent = 'Ver mas';
+        }
+    });
+});
+
 // VINCULACION CON API DE FAKESTORE. Me va a traer toda la info alli subida
 
 const API_URL = 'https://fakestoreapi.com/products';
@@ -139,4 +158,6 @@ function agregarAlCarrito(producto) {
 
     alert('Producto agregado al carrito');
 }
+
+
 
